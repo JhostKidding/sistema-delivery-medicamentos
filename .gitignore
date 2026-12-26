@@ -2,14 +2,19 @@
 target/
 *.class
 
-# Configuracion local de NetBeans
+# Archivos locales de IDE (no compartir entre PCs)
 nb-configuration.xml
 
 # Archivos generados en ejecucion y temporales
 *.log
 facturas.csv
 
-# Sistema operativo
+# Archivos del sistema operativo
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Configuracion local de IntelliJ IDEA
+.idea/
+*.iml
+out/
