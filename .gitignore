@@ -1,0 +1,15 @@
+# Salidas compiladas (Maven)
+target/
+*.class
+
+# Configuracion local de NetBeans
+nb-configuration.xml
+
+# Archivos generados en ejecucion y temporales
+*.log
+facturas.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
