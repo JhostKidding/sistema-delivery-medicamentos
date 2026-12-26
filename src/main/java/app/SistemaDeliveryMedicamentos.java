@@ -8,6 +8,6 @@ package app;
  *
  * @author Jhost
  */
-public class SistemaDeliveryMedicamento {
+public class SistemaDeliveryMedicamentos {
     
 }
