@@ -7,6 +7,7 @@ package registros;
 /**
  *
  * @author Jhost, Cami, Vicky
+ * Prueba
  */
 public class RegistroEmpleados {
     
