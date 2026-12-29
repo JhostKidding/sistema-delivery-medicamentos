@@ -6,7 +6,7 @@ package modelo.transacciones;
 
 /**
  *
- * @author Jhost
+ * @author Camila
  */
 public class DetallePedido {
     
