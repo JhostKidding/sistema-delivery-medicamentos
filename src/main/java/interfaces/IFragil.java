@@ -10,5 +10,5 @@ package interfaces;
  */
 public interface IFragil {
 
-    String regularTemperatura();
+    String empaquetarConCuidado();
 }

@@ -9,5 +9,5 @@ package interfaces;
  * @author Jhost
  */
 public interface IVehiculoProtegido {
-    
+    boolean ofreceProteccionClimatica();
 }

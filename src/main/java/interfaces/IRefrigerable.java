@@ -9,5 +9,5 @@ package interfaces;
  * @author Jhost
  */
 public interface IRefrigerable {
-    
+     String regularTemperatura();
 }
