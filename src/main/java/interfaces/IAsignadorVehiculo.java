@@ -6,7 +6,7 @@ package interfaces;
 
 /**
  *
- * @author Jhost
+ * @author Camila
  */
 public interface IAsignadorVehiculo {
     
