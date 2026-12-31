@@ -4,10 +4,13 @@
  */
 package interfaces;
 
+import modelo.flota.Vehiculo;
+import modelo.transacciones.Pedido;
+import java.util.List;
 /**
  *
  * @author Camila
  */
 public interface IAsignadorVehiculo {
-    
+    Vehiculo asignarVehiculo(Pedido p, List<Vehiculo> flota);
 }
